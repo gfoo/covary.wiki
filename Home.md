@@ -9,4 +9,5 @@ The software is composed of distributed components implementing services such as
 
 ### Software architecture
 
-![Distributed services](docs/architecture.png)
+[[https://github.com/gfoo/covary/blob/main/docs/architecture.png|alt=Distributed services]]
+  
