@@ -9,3 +9,4 @@ The software is composed of distributed components implementing services such as
 
 ### Software architecture
 
+![Distributed services](docs/architecture.png)
