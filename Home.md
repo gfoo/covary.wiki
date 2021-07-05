@@ -11,7 +11,7 @@ Corpus analyzers allow to compute metrics representing a corpus at a certain poi
 [[https://github.com/gfoo/covary/blob/main/docs/architecture.png|alt=Distributed services]]
   
 The software is composed of distributed components implementing services such as:
-- retrieve corpus content (from external sources like Twitter, Wikipedia etc.)
-- compute corpus metrics (ngrams stats, Word2Vec semantics measures etc.)
-- user and components management (manage component configuration, corpus storage and their analyzed metrics)
-- end user UI (result consultations per user)
+- Corpus probe: retrieve corpus content (from external sources like Twitter, Wikipedia etc.)
+- Corpus analyser: compute corpus metrics (ngrams stats, Word2Vec semantics measures etc.)
+- UI Admin + API: user and components management (manage component configuration, corpus storage and their analyzed metrics)
+- End user UI: result consultations per user
